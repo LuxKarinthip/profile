@@ -1,4 +1,3 @@
-# profile
 # Karinthip Sribunrueang — Interactive Portfolio
 
 **Data Analytics & Business Planning Professional** | 15+ Years in Banking, Lending & Insurance
@@ -8,7 +7,7 @@
 ---
 
 ## Highlights Included on the Site
-- **Core Capabilities:** SQL, Python (Pandas, NumPy, Scikit-learn, Geospatial Analysis), Power BI, Advanced Excel Modeling, and Tableau (Familiar)
+- **Core Capabilities:** SQL, Python (Geospatial Analysis), Power BI, Advanced Excel Modeling, and Tableau (Familiar)
 - **Interactive Business & Risk Simulator:** Conceptual sensitivity lab demonstrating the balance between volume growth, risk-based pricing, Loss Ratio control, and operational efficiency
 - **Verified Track Record:** 1st Prize – Aioi Innovation Award, KMUTT Data Science Program, T.I.I. Non-Life Insurance Professional Certification, and featured analytics project
 - **Career Journey & Education:** 15+ years across Aioi Bangkok Insurance, Dhipaya Insurance, Bangkok Insurance, and TISCO Bank | M.Econ. in Business Economics (NIDA) & B.B.A. in Finance (Thammasat University)
